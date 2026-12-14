@@ -1,0 +1,7 @@
+{
+  "packages": [
+    {"name":"left-pad","version":"1.2.0","integrity":"sha512-abc"},
+    {"name":"requests","version":"2.31.0"},
+    {"name":"old-dep","version":"4.0.0","integrity":"sha512-xyz"}
+  ]
+}
