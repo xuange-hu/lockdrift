@@ -1,6 +1,6 @@
 # lockdrift
 
-****manifest 里加了新依赖却没更新 lock,lock 里还留着早就下线的包。lockdrift 做双文件事实对账,把「声明」与「锁定」的漂移逐条钉出来。**** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
+**manifest 里加了新依赖却没更新 lock,lock 里还留着早就下线的包。lockdrift 做双文件事实对账,把「声明」与「锁定」的漂移逐条钉出来。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
 
