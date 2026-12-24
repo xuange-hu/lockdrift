@@ -6,20 +6,26 @@
 
 ```bash
 cd lockdrift
-python -m pip install -e .
+python -m pip install "lockdrift @ git+https://github.com/xuange-hu/lockdrift@v1"
 python -m lockdrift --manifest config/manifest.json --lock config/lock.json
 python -m lockdrift --manifest config/manifest.json --lock config/lock.json --format json
 python -m lockdrift --manifest config/manifest.json --lock config/lock.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 lockdrift report
   scanned   : 3
   findings  : 4
-  [critical  ] LD003 manifest.json:2 version conflict
+  [critical] LD003 manifest.json:1 version conflict
              evidence: name=left-pad manifest=1.3.0 lock=1.2.0
+  [high    ] LD004 lock.json:2 locked package without integrity
+             evidence: name=requests integrity missing
+  [high    ] LD001 manifest.json:2 dependency missing from lock
+             evidence: name=new-lib requested=2.0.0 lock=missing
+  [medium  ] LD002 lock.json:1 residual locked package
+             evidence: name=old-dep version=4.0.0 manifest=missing
 ```
 
 ## 规则表
